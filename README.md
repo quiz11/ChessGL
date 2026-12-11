@@ -1,6 +1,6 @@
 # ChessGL (OpenGL / GLSL 1.30)
 
-Interaktywna aplikacja 3D czasu rzeczywistego umożliwiająca rozegranie partii szachów dla dwóch graczy (*hot-seat*) na trójwymiarowej scenie z obsługą kamery orbitalnej, selekcji obiektów myszą, cieni, odbić lustrzanych oraz mapowania normalnych.
+Interaktywna aplikacja 3D czasu rzeczywistego umożliwiająca rozegranie partii szachów dla dwóch graczy na trójwymiarowej scenie z obsługą kamery orbitalnej, selekcji obiektów myszą, cieni, odbić lustrzanych oraz mapowania normalnych.
 
 ---
 
@@ -125,6 +125,6 @@ Każda klatka w `displayCallback()` w `src/main.cpp` jest rysowana w następują
 
 ## Możliwości rozbudowy
 
-- **Zasady specjalne szachów:** dopisanie roszady i bicia w przelocie (*en passant*) w `ChessGame::pseudoMoves()` i `ChessGame::makeMove()`.
-- **Zewnętrzne modele i tekstury:** podmiana funkcji `create*Mesh()` w `Graphics.cpp` na loader plików `.obj` oraz zastąpienie proceduralnych tekstur wczytywaniem plików `.png`/`.jpg` (np. przez `stb_image.h`).
+- **Zasady specjalne szachów:** dopisanie roszady i bicia w przelocie w `ChessGame::pseudoMoves()` i `ChessGame::makeMove()`.
+- **Zewnętrzne modele i tekstury:** podmiana funkcji `create*Mesh()` w `Graphics.cpp` na loader plików `.obj` oraz zastąpienie proceduralnych tekstur wczytywaniem plików `.png`/`.jpg`.
 - **Zegar szachowy / AI:** dodanie prostego algorytmu *minimax* z odcinaniem alfa-beta jako opcjonalnego przeciwnika komputerowego.
